@@ -1,5 +1,5 @@
 {
- "run_date": "2026-12-14",
+ "run_date": "2026-12-15",
  "counts": {
   "sites": 219,
   "parses": 23,
@@ -18,22 +18,14 @@
  "cms_probe": {
   "probed": 39,
   "verdicts": {
-   "alive": 23,
-   "uncertain": 8,
+   "alive": 24,
+   "uncertain": 7,
    "dead": 8
   }
  },
  "in_out": {
-  "in": [
-   "🌫┆灰松┆网盘",
-   "🎆┆花火┆APP",
-   "📄┆留白┆APP"
-  ],
-  "out": [
-   "☘️┆听风┆知秋",
-   "🤡魔都┃动漫🤡",
-   "🎃‍小红┃听书🎃"
-  ]
+  "in": [],
+  "out": []
  },
  "quality_claims_renamed": [
   {
